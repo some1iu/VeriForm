@@ -23,7 +23,14 @@ def validate_receipt(receipt):
     if cash is not None and total is not None and change is not None:
         if cash - total != change:
             errors.append("Cash - total does not equal change")
+        # Check whether candidate item amounts add up to the total.
+    if len(amounts) >= 4 and total is not None:
+        candidate_item_amounts = amounts[:-3]
 
+        if sum(candidate_item_amounts) != total:
+            errors.append(
+                "Candidate item amounts do not add up to total"
+            )   
     # Check detected amounts.
     if any(amount < 0 for amount in amounts):
         errors.append("Negative amount detected")
