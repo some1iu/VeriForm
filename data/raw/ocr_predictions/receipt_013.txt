@@ -1,0 +1,17 @@
+. ~ snes hurt MN <e-
+a hoe
+: & leew
+Dee ee ooee
+
+a = eet
+o 1 MINERAL 600 ML 7727
+sisi 1 BULGOGI RICE R
+
+33,636
+
+aed Subtotal 41,364
+E Tax 4,136
+45,500
+50,000
+-4,500
+

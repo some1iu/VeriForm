@@ -1,0 +1,27 @@
+{
+    "source": "data\\raw\\images\\receipt_000.png",
+    "ocr_text": "16,500\n183,000\n\n16,000\n45,500\n50,000\n\n4,500\n",
+    "extracted_data": {
+        "line_items": [],
+        "detected_amounts": [
+            16500,
+            183000,
+            16000,
+            45500,
+            50000,
+            4500
+        ],
+        "total": 45500,
+        "cash": 50000,
+        "change": 4500,
+        "review_required": true
+    },
+    "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": [
+            "Line items not extracted"
+        ],
+        "review_required": true
+    }
+}
