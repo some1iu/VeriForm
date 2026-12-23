@@ -17,8 +17,10 @@
         "review_required": true
     },
     "validation": {
-        "valid": true,
-        "errors": [],
+        "valid": false,
+        "errors": [
+            "Candidate item amounts do not add up to total"
+        ],
         "warnings": [
             "Line items not extracted"
         ],
